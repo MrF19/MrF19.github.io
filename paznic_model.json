@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-25-ok-da39a3ee",
+ "facut": "2026-12-25T22:18:51+00:00",
+ "nivel": "ok",
+ "mesaje": [],
+ "cifre": {
+  "notare_de_la": "2026-12-18",
+  "note": {
+   "1x2_aplicatie": {
+    "n": 2021,
+    "nimerit": 49.0,
+    "brier": 0.6155
+   },
+   "1x2_goluri": {
+    "n": 2021,
+    "nimerit": 48.9,
+    "brier": 0.617
+   },
+   "1x2_bet365": {
+    "n": 1585,
+    "nimerit": 52.6,
+    "brier": 0.5788
+   },
+   "gg_aplicatie": {
+    "n": 2021,
+    "nimerit": 55.8,
+    "brier": 0.2441
+   },
+   "gg_fara_ml": {
+    "n": 2021,
+    "nimerit": 54.6,
+    "brier": 0.2487
+   },
+   "gg_bet365": {
+    "n": 1504,
+    "nimerit": 56.3,
+    "brier": 0.243
+   },
+   "o25_aplicatie": {
+    "n": 2021,
+    "nimerit": 60.6,
+    "brier": 0.2358
+   },
+   "o25_fara_ml": {
+    "n": 2021,
+    "nimerit": 58.8,
+    "brier": 0.2386
+   },
+   "o25_bet365": {
+    "n": 1415,
+    "nimerit": 60.4,
+    "brier": 0.2366
+   }
+  },
+  "maine": {
+   "n": 465,
+   "doi_la_suta": 28.6,
+   "cu_cote": 321,
+   "acord_la_suta": 83.8
+  },
+  "ieri": {
+   "zi": "2026-12-20",
+   "n": 670,
+   "nimerit": 48.5
+  }
+ }
+}
